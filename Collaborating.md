@@ -5,12 +5,12 @@ Trello + Slack via invites
 
 #### Workflow
 ---
-We'll be using the Feature Branch Workflow for the now but once everyone's comfortable and we have a stable version of the app, we'll be switching to Gitflow Workflow. We can discuss further on Tuesday (2/17/16). 
+As of 4/19/16 we're switching our default branch on Github to `dev`. We are using a simplified version of Gitflow Workflow. Your pull requests should come into the `dev` branch which will serve as a staging environment for releases. When a release is ready we'll be merging into master.
 
-###### Git cheatsheet for Feature Branch workflow:
+###### Git cheatsheet for workflow:
 
-1. `$ git clone [repo]` or `$ git pull origin master` - always pull before you start working
-2. `$ git checkout -b david-[feature name] master` - will create a branch based off master
+1. `$ git clone [repo]` or `$ git pull origin dev` - always pull before you start working
+2. `$ git checkout -b david-[feature name] dev` - will create a branch based off master
 3. `$ git status` - track often since we're working on same remote
 4. `$ git add [file]` or `$ git add .` for all
 5. `$ git commit -m [description of what you did]`
@@ -20,4 +20,4 @@ We'll be using the Feature Branch Workflow for the now but once everyone's comfo
 
 > I recommend installing [Github's command line interface](https://hub.github.com/) to make your lives' easier.
 
-`$ hub browse` - will open up your browser to the Github page for that repo at which point you just click submit pull request and let us merge it once we've reviewed the code
+`$ hub browse` - will open up your browser to the Github page for that repo at which point you just click submit pull request and let us merge it once we've reviewed the code.
