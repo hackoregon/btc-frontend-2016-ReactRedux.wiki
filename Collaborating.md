@@ -12,7 +12,7 @@ As of 4/19/16 we're switching our default branch on Github to `dev`. We are usin
 ###### Git cheatsheet for workflow:
 
 1. `$ git clone [repo]` or `$ git pull origin dev` - always pull before you start working
-2. `$ git checkout -b [issue#]-[feature name or bug] dev` - will create a branch based off master
+2. `$ git checkout -b [issue#]-[feature name or bug] dev` - will create a branch based off the working dev branch
 3. `$ git status` - track often since we're working on same remote
 4. `$ git add [file]` or `$ git add .` for all
 5. `$ git commit -m [description of what you did]` - if you add closes
