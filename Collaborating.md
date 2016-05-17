@@ -30,6 +30,7 @@ bug-fix#123
 bug-fix-username/repo#123  (issue in another repo)
 ```
 
+##### Github/Terminal tips
 > I recommend installing [Github's command line interface](https://hub.github.com/) to make your lives' easier.
 
 `$ hub browse` - will open up your browser to the Github page for that repo at which point you just click submit pull request and let us merge it once we've reviewed the code.
