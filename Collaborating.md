@@ -2,7 +2,7 @@
 ---
 
 Trello + Slack via invites
-Waffle.io: https://waffle.io/hackoregon/btc-frontend-2016-ReactRedux - issue tracker and frontend work
+[Waffle.io](https://waffle.io/hackoregon/btc-frontend-2016-ReactRedux) - issue tracker and frontend work
 
 #### Workflow
 ---
